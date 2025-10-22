@@ -1,0 +1,6 @@
+{
+    "heartbeat_interval": 5,
+    "oled_width": 20,
+    "scroll_delay": 0.5,
+    "scroll_pause": 1.5
+}
